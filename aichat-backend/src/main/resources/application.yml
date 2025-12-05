@@ -1,0 +1,17 @@
+
+server:
+  port: 8080
+
+knife4j:
+  enable: true
+  openapi:
+    title: aichat api
+    group:
+      test1:
+        group-name: ainaojing
+        api-rule: package
+        api-rule-resources:
+          - com.example.aichat.controller
+
+ai:
+  apikey: e9b7a92f-30d3-4218-ad6b-91d83a7fc619
